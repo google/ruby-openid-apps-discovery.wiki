@@ -25,7 +25,7 @@ NAMESPACES =
 
 ### Instance Method Summary 
 
-``#discover_site(domain) ⇒ Object
+``#discover_site(domain) ⇒ Object``
 
 Handles discovery for a domain. 
 ``#discover_user(domain, claimed_id) ⇒ Object
