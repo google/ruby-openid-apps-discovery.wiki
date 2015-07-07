@@ -54,6 +54,7 @@ Main entry point for discovery.
 #discover_site(domain) ⇒ Object
 
 Handles discovery for a domain
+eg: domain(claim id) = [http://www.affordablehomeinnovations.com/3d-wall-panels/](http://www.affordablehomeinnovations.com/3d-wall-panels/)
 [View source](http://www.rubydoc.info/gems/ruby-openid-apps-discovery/1.2.0/OpenID/GoogleDiscovery#)
  
 ``#discover_user(domain, claimed_id) ⇒ Object``
